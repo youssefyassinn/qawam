@@ -60,6 +60,8 @@ Part A is a graph network (ST-GCN) that decides whether the repetition is correc
 
 The main limitation is that phone keypoints are noisier than laboratory data~\cite{stenum2021}. To reduce this, BlazePose is also run on KIMORE's videos, so the model is trained on the same kind of keypoints it will see on a phone. The drop in accuracy on phone video is also measured (Table~\ref{tab:eval}).
 
+A second limitation is that the volunteers are healthy adults copying planned mistakes, as in UI-PRMD~\cite{vakanski2018}, so their errors may be cleaner than those of real patients. To reduce this, KIMORE's patient recordings are used in training, results are reported for each dataset separately, and the data is split by person so that the model is always tested on people it has not seen.
+
 % ---------------------------------------------------------------------
 \section{Tools, Data and Development Process}\label{sec:tools}
 
