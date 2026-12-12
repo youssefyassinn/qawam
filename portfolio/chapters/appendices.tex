@@ -1,0 +1,99 @@
+% =====================================================================
+\chapter{Project Plan (Gantt Chart)}\label{app:gantt}
+\begin{guidance}
+  \item Mandatory evidence of project management. Show work packages, tasks, milestones and dependencies. Edit the bars below (units are weeks) or replace with an image.
+\end{guidance}
+
+% chapters/gantt.tex — Gantt chart for Appendix A
+% Packages already loaded by main.tex: pgfgantt, xcolor[dvipsnames], graphicx
+
+\begin{figure}[htbp]
+	\centering
+	\resizebox{\textwidth}{!}{%
+		\begin{ganttchart}[
+			hgrid, vgrid,
+			x unit=0.48cm,
+			y unit chart=0.6cm,
+			title label font=\tiny\bfseries,
+			bar label font=\scriptsize,
+			group label font=\scriptsize\bfseries,
+			milestone label font=\scriptsize\itshape,
+			bar/.append style={fill=NavyBlue!70},
+			group/.append style={fill=Mahogany!80},
+			milestone/.append style={fill=Goldenrod!90}
+			]{1}{24}
+			\gantttitle{24-Week Final Year Project Timeline}{24} \\
+			\gantttitlelist{1,...,24}{1} \\
+			
+			% --- WP1: Research & Ethics (Weeks 1-4) ---
+			\ganttgroup{WP1: Research \& Ethics}{1}{4} \\
+			\ganttbar{Literature Review}{1}{3} \\
+			\ganttbar{Ethics Submission}{2}{4} \\
+			\ganttmilestone{Ethics Approval Gate}{4} \\
+			
+			% --- WP2: Requirements & Design (Weeks 5-8) ---
+			\ganttgroup{WP2: Requirements \& Design}{5}{8} \\
+			\ganttbar{Exercise Selection \& Error Catalogue}{5}{6} \\
+			\ganttbar{Dataset Prep (KIMORE, UI-PRMD)}{5}{7} \\
+			\ganttbar{Recording Protocol for Volunteers}{6}{7} \\
+			\ganttbar{Pipeline \& App Architecture}{7}{8} \\
+			\ganttmilestone{Design Baseline Gate}{8} \\
+			
+			% --- WP3: Core Implementation (Weeks 9-16) ---
+			\ganttgroup{WP3: Core Implementation}{9}{16} \\
+			\ganttbar{Sprint 1: Pose Extraction \& Preprocessing}{9}{10} \\
+			\ganttbar{Sprint 2: Rep Segmentation \& Joint Angles}{11}{12} \\
+			\ganttmilestone{MVP Prototype Gate}{12} \\
+			\ganttbar{Volunteer Data Collection}{11}{14} \\
+			\ganttbar{Sprint 3: Correctness Classifier}{13}{14} \\
+			\ganttbar{Sprint 4: Feedback Interface \& Integration}{15}{16} \\
+			\ganttmilestone{Feature Freeze}{16} \\
+			
+			% --- WP4: Testing & Evaluation (Weeks 17-20) ---
+			\ganttgroup{WP4: Testing \& Evaluation}{17}{20} \\
+			\ganttbar{Model Evaluation \& Ablation}{17}{18} \\
+			\ganttbar{User Testing with Volunteers}{18}{20} \\
+			\ganttbar{Bug Fixing \& Refinement}{19}{20} \\
+			\ganttmilestone{Evaluation Complete}{20} \\
+			
+			% --- WP5: Documentation & Delivery (Weeks 19-24) ---
+			\ganttgroup{WP5: Documentation \& Delivery}{19}{24} \\
+			\ganttbar{Thesis Writing}{19}{23} \\
+			\ganttbar{Demo \& Presentation Prep}{22}{24} \\
+			\ganttmilestone{Final Submission}{24}
+		\end{ganttchart}%
+	}
+	\caption{24-week project plan for the home physiotherapy exercise assessment system}
+	\label{fig:gantt}
+\end{figure}
+
+
+% =====================================================================
+\chapter{GitHub Repository and Commit Evidence}\label{app:github}
+\begin{guidance}
+  \item Mandatory. Repository URL and a screenshot or log of commits. Code itself is NOT included in the report.
+\end{guidance}
+Repository: \githuburl
+
+The repository is private until the implementation starts; access is given to the supervisor and markers on request.
+
+\IfFileExists{figures/github-commits.png}{%
+\begin{figure}[htbp]\centering
+  \includegraphics[width=\textwidth]{figures/github-commits.png}
+  \caption{GitHub commit history}
+\end{figure}}{}
+
+% =====================================================================
+\chapter{Ethics Application Confirmation}
+Application reference: 220 (TKH course ethics form, primary and secondary data). Submitted on 11 December 2026; status: awaiting approval. No volunteer data will be collected until approval is granted.
+
+% =====================================================================
+\chapter{Supervisor Meeting Log (optional)}
+{\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Date} & \textbf{Discussed} & \textbf{Agreed actions}\\
+\midrule
+8 Dec 2026 & Model design: clear input and output; how to name the error & Defined the input as one repetition (60 frames, 13 joints); added comparison with a correct reference repetition (DTW)\\
+\bottomrule
+\end{tabularx}}
