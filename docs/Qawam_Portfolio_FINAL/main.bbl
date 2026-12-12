@@ -1,0 +1,135 @@
+\begin{thebibliography}{10}
+
+\bibitem{argent2018}
+R.~Argent, A.~Daly, and B.~Caulfield, ``Patient involvement with home-based
+  exercise programs: Can connected health interventions influence adherence?,''
+  {\em JMIR mHealth and uHealth}, vol.~6, no.~3, p.~e47, 2018.
+
+\bibitem{lambert2017}
+T.~E. Lambert, L.~A. Harvey, C.~Avdalis, L.~W. Chen, S.~Jeyalingam, C.~A.
+  Pratt, H.~J. Tatum, J.~L. Bowden, and B.~R. Lucas, ``An app with remote
+  support achieves better adherence to home exercise programs than paper
+  handouts in people with musculoskeletal conditions: A randomised trial,''
+  {\em Journal of Physiotherapy}, vol.~63, no.~3, pp.~161--167, 2017.
+
+\bibitem{bazarevsky2020}
+V.~Bazarevsky, I.~Grishchenko, K.~Raveendran, T.~Zhu, F.~Zhang, and
+  M.~Grundmann, ``{BlazePose}: On-device real-time body pose tracking.'' CVPR
+  Workshop on Computer Vision for Augmented and Virtual Reality,
+  arXiv:2006.10204, 2020.
+
+\bibitem{deb2022}
+S.~Deb, M.~F. Islam, S.~Rahman, and S.~Rahman, ``Graph convolutional networks
+  for assessment of physical rehabilitation exercises,'' {\em IEEE Transactions
+  on Neural Systems and Rehabilitation Engineering}, vol.~30, pp.~410--419,
+  2022.
+
+\bibitem{sardari2023}
+S.~Sardari, S.~Sharifzadeh, A.~Daneshkhah, B.~Nakisa, S.~W. Loke, V.~Palade,
+  and M.~J. Duncan, ``Artificial intelligence for skeleton-based physical
+  rehabilitation action evaluation: A systematic review,'' {\em Computers in
+  Biology and Medicine}, vol.~158, p.~106835, 2023.
+
+\bibitem{vakanski2018}
+A.~Vakanski, H.-P. Jun, D.~Paul, and R.~Baker, ``A data set of human body
+  movements for physical rehabilitation exercises,'' {\em Data}, vol.~3, no.~1,
+  p.~2, 2018.
+
+\bibitem{debnath2022}
+B.~Debnath, M.~O'Brien, M.~Yamaguchi, and A.~Behera, ``A review of computer
+  vision-based approaches for physical rehabilitation and assessment,'' {\em
+  Multimedia Systems}, vol.~28, no.~1, pp.~209--239, 2022.
+
+\bibitem{zaher2024survey}
+M.~Zaher, A.~Atia, A.~Ghoneim, and L.~Abdelhamid, ``Artificial intelligence
+  techniques in enhancing home-based rehabilitation: A survey,'' {\em FCI-H
+  Informatics Bulletin}, 2024.
+
+\bibitem{clark2012}
+R.~A. Clark, Y.-H. Pua, K.~Fortin, C.~Ritchie, K.~E. Webster, L.~Denehy, and
+  A.~L. Bryant, ``Validity of the {Microsoft Kinect} for assessment of postural
+  control,'' {\em Gait \& Posture}, vol.~36, no.~3, pp.~372--377, 2012.
+
+\bibitem{cao2021openpose}
+Z.~Cao, G.~Hidalgo, T.~Simon, S.-E. Wei, and Y.~Sheikh, ``{OpenPose}: Realtime
+  multi-person {2D} pose estimation using part affinity fields,'' {\em IEEE
+  Transactions on Pattern Analysis and Machine Intelligence}, vol.~43, no.~1,
+  pp.~172--186, 2021.
+
+\bibitem{lugaresi2019}
+C.~Lugaresi, J.~Tang, H.~Nash, C.~McClanahan, E.~Uboweja, M.~Hays, F.~Zhang,
+  C.-L. Chang, M.~G. Yong, J.~Lee, W.-T. Chang, W.~Hua, M.~Georg, and
+  M.~Grundmann, ``{MediaPipe}: A framework for building perception pipelines.''
+  arXiv:1906.08172, 2019.
+
+\bibitem{stenum2021}
+J.~Stenum, C.~Rossi, and R.~T. Roemmich, ``Two-dimensional video-based analysis
+  of human gait using pose estimation,'' {\em PLoS Computational Biology},
+  vol.~17, no.~4, p.~e1008935, 2021.
+
+\bibitem{kidzinski2020}
+{\L}.~Kidzi{\'n}ski, B.~Yang, J.~L. Hicks, A.~Rajagopal, S.~L. Delp, and M.~H.
+  Schwartz, ``Deep neural networks enable quantitative movement analysis using
+  single-camera videos,'' {\em Nature Communications}, vol.~11, p.~4054, 2020.
+
+\bibitem{capecci2019}
+M.~Capecci, M.~G. Ceravolo, F.~Ferracuti, S.~Iarlori, A.~Monteri{\`u},
+  L.~Romeo, and F.~Verdini, ``The {KIMORE} dataset: {KI}nematic assessment of
+  {MO}vement and clinical scores for remote monitoring of physical
+  {RE}habilitation,'' {\em IEEE Transactions on Neural Systems and
+  Rehabilitation Engineering}, vol.~27, no.~7, pp.~1436--1448, 2019.
+
+\bibitem{liao2020}
+Y.~Liao, A.~Vakanski, and M.~Xian, ``A deep learning framework for assessing
+  physical rehabilitation exercises,'' {\em IEEE Transactions on Neural Systems
+  and Rehabilitation Engineering}, vol.~28, no.~2, pp.~468--477, 2020.
+
+\bibitem{yan2018}
+S.~Yan, Y.~Xiong, and D.~Lin, ``Spatial temporal graph convolutional networks
+  for skeleton-based action recognition,'' in {\em Proceedings of the AAAI
+  Conference on Artificial Intelligence}, vol.~32, pp.~7444--7452, 2018.
+
+\bibitem{mourchid2023}
+Y.~Mourchid and R.~Slama, ``{D-STGCNT}: A dense spatio-temporal graph
+  conv-{GRU} network based on transformer for assessment of patient physical
+  rehabilitation,'' {\em Computers in Biology and Medicine}, p.~107420, 2023.
+
+\bibitem{hamdy2024}
+A.~Hamdy, A.~Taie, M.~Zaher, A.~M. Al-Emrany, O.~S.~M. Ahmed, and A.~Atia,
+  ``Enhancing physical therapy through transformer-based models: A study on
+  exercise classification,'' in {\em Proceedings of the 2024 Intelligent
+  Methods, Systems, and Applications (IMSA)}, 2024.
+
+\bibitem{zaher2023framework}
+M.~Zaher, A.~Samir, A.~Ghoneim, L.~Abdelhamid, and A.~Atia, ``A framework for
+  assessing physical rehabilitation exercises,'' in {\em Proceedings of the
+  2023 Intelligent Methods, Systems, and Applications (IMSA)}, 2023.
+
+\bibitem{zaher2025}
+M.~Zaher, A.~S. Ghoneim, L.~Abdelhamid, and A.~Atia, ``Rehabilitation
+  monitoring and assessment: A comparative analysis of feature engineering and
+  machine learning algorithms on the {UI-PRMD} and {KIMORE} benchmark
+  datasets,'' {\em Journal of Information and Telecommunication}, pp.~1--21,
+  2025.
+
+\bibitem{peffers2007}
+K.~Peffers, T.~Tuunanen, M.~A. Rothenberger, and S.~Chatterjee, ``A design
+  science research methodology for information systems research,'' {\em Journal
+  of Management Information Systems}, vol.~24, no.~3, pp.~45--77, 2007.
+
+\bibitem{sakoe1978}
+H.~Sakoe and S.~Chiba, ``Dynamic programming algorithm optimization for spoken
+  word recognition,'' {\em IEEE Transactions on Acoustics, Speech, and Signal
+  Processing}, vol.~26, no.~1, pp.~43--49, 1978.
+
+\bibitem{brooke1996}
+J.~Brooke, ``{SUS}: A ``quick and dirty'' usability scale,'' in {\em Usability
+  Evaluation in Industry} (P.~W. Jordan, B.~Thomas, B.~A. Weerdmeester, and
+  I.~L. McClelland, eds.), pp.~189--194, London, U.K.: Taylor \& Francis, 1996.
+
+\bibitem{lewis2018}
+J.~R. Lewis, ``The {System Usability Scale}: Past, present, and future,'' {\em
+  International Journal of Human--Computer Interaction}, vol.~34, no.~7,
+  pp.~577--590, 2018.
+
+\end{thebibliography}
