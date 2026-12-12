@@ -1,3 +1,9 @@
+% =====================================================================
+\chapter{Project Plan (Gantt Chart)}\label{app:gantt}
+\begin{guidance}
+  \item Mandatory evidence of project management. Show work packages, tasks, milestones and dependencies. Edit the bars below (units are weeks) or replace with an image.
+\end{guidance}
+
 % chapters/gantt.tex — Gantt chart for Appendix A
 % Packages already loaded by main.tex: pgfgantt, xcolor[dvipsnames], graphicx
 
@@ -60,3 +66,31 @@
 	\caption{24-week project plan for the home physiotherapy exercise assessment system}
 	\label{fig:gantt}
 \end{figure}
+
+
+% =====================================================================
+\chapter{GitHub Repository and Commit Evidence}\label{app:github}
+\begin{guidance}
+  \item Mandatory. Repository URL and a screenshot or log of commits. Code itself is NOT included in the report.
+\end{guidance}
+Repository: \githuburl
+
+ \begin{figure}[htbp]\centering
+  \includegraphics[width=\textwidth]{figures/github-commits.png}
+   \caption{GitHub commit history}
+ \end{figure}
+
+% =====================================================================
+\chapter{Ethics Application Confirmation}
+Application reference: 220 (TKH course ethics form, primary and secondary data). Submitted on 11 December 2026; status: awaiting approval. No volunteer data will be collected until approval is granted.
+
+% =====================================================================
+\chapter{Supervisor Meeting Log (optional)}
+{\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Date} & \textbf{Discussed} & \textbf{Agreed actions}\\
+\midrule
+8 Dec 2026 & Model design: clear input and output; how to name the error & Defined the input as one repetition (60 frames, 13 joints); added comparison with a correct reference repetition (DTW)\\
+\bottomrule
+\end{tabularx}}

@@ -11,4 +11,4 @@ To develop and evaluate a phone-camera system that judges each repetition of a h
 Can an ordinary phone camera reliably identify which repetitions are performed incorrectly, and which error was made?
 
 ## Status
-Project Discovery stage: proposal, literature review and methodology are complete. The LaTeX source of the portfolio is in [portfolio/](portfolio). Implementation starts in week 9 of the 24-week plan (see [docs/project-plan.md](docs/project-plan.md)).
+Project Discovery stage: proposal, literature review and methodology are complete. The LaTeX source of the portfolio is in [docs/Qawam_Portfolio_FINAL/](docs/Qawam_Portfolio_FINAL). Implementation starts in week 9 of the 24-week plan (see [docs/project-plan.md](docs/project-plan.md)).
